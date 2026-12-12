@@ -6,10 +6,11 @@ import Footer from "@/components/Footer";
 import { usePageAnalytics } from "@/hooks/usePageAnalytics";
 import collageCover from "@/assets/collage-cover.jpg";
 import dMark from "@/assets/logos/logo-generated-d.png";
-import hpLogo from "@/assets/logos/hp-logo.png";
-import verizonLogo from "@/assets/logos/verizon-logo.png";
-import integrateLogo from "@/assets/logos/integrate-logo.png";
-import genuinLogo from "@/assets/logos/genuin-logo.png";
+import collageLogo from "@/assets/logos/mark-collage.png";
+import hpLogo from "@/assets/logos/mark-hp.png";
+import verizonLogo from "@/assets/logos/mark-verizon.png";
+import integrateLogo from "@/assets/logos/mark-integrate.png";
+import genuinLogo from "@/assets/logos/mark-genuin.png";
 import verizonThumb from "@/assets/verizon-thumb.png";
 import hpThumb from "@/assets/hp-thumb.png";
 import nuanceoThumb from "@/assets/nuanceo-card.jpg";
@@ -139,12 +140,13 @@ const Home = () => {
                         help. The structure is what makes them useful.
                     </p>
 
-                    {/* Prior companies, deliberately understated */}
+                    {/* Companies. Marks are pre-flattened to one neutral grey. */}
                     <div className="flex flex-wrap gap-8 md:gap-12 items-center mt-10">
-                        <img src={hpLogo} alt="HP" className="h-9 md:h-12 w-auto opacity-50 grayscale hover:opacity-100 hover:grayscale-0 transition-all duration-300" />
-                        <img src={verizonLogo} alt="Verizon" className="h-6 md:h-8 w-auto opacity-50 grayscale hover:opacity-100 hover:grayscale-0 transition-all duration-300" />
-                        <img src={integrateLogo} alt="Integrate BPD" className="h-6 md:h-8 w-auto opacity-50 grayscale hover:opacity-100 hover:grayscale-0 transition-all duration-300" />
-                        <img src={genuinLogo} alt="Genuin" className="h-9 md:h-12 w-auto opacity-50 grayscale hover:opacity-100 hover:grayscale-0 transition-all duration-300" />
+                        <img src={collageLogo} alt="Collage AI" className="h-[20px] md:h-[27px] w-auto opacity-60 hover:opacity-100 transition-opacity duration-300" />
+                        <img src={hpLogo} alt="HP" className="h-[30px] md:h-[40px] w-auto opacity-60 hover:opacity-100 transition-opacity duration-300" />
+                        <img src={verizonLogo} alt="Verizon" className="h-[19px] md:h-[26px] w-auto opacity-60 hover:opacity-100 transition-opacity duration-300" />
+                        <img src={integrateLogo} alt="Integrate BPD" className="h-[19px] md:h-[25px] w-auto opacity-60 hover:opacity-100 transition-opacity duration-300" />
+                        <img src={genuinLogo} alt="Genuin" className="h-[20px] md:h-[26px] w-auto opacity-60 hover:opacity-100 transition-opacity duration-300" />
                     </div>
                 </Shell>
 
