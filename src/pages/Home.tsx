@@ -92,7 +92,7 @@ const SectionLabel = ({ children }: { children: React.ReactNode }) => (
 );
 
 const Shell = ({ id, children, className = "" }: { id?: string; children: React.ReactNode; className?: string }) => (
-    <section id={id} className={`max-w-[920px] mx-auto px-6 md:px-8 ${className}`}>
+    <section id={id} className={`max-w-[1080px] mx-auto px-5 md:px-6 ${className}`}>
         {children}
     </section>
 );
@@ -123,7 +123,7 @@ const Home = () => {
                         className="w-14 h-14 object-contain mb-8"
                     />
                     <h1 className="text-[1.75rem] md:text-[2.5rem] font-bold text-foreground leading-[1.15] tracking-tight mb-6">
-                        I design products, then I build them.
+                        I'm Devanshu, a designer who builds.
                     </h1>
                     <p className="text-base md:text-lg text-foreground/70 leading-relaxed max-w-[62ch]">
                         Building a learning platform at Collage AI, based in Boston. Before Collage, I've

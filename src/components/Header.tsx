@@ -38,8 +38,8 @@ const Header = ({ variant = "default" }: HeaderProps) => {
   // Over a dark hero the links must start white and go dark once the bar fills in.
   const overHero = variant === "default" && !isScrolled;
   const link = [
-    "text-[13px] font-medium tracking-[0.01em] transition-colors duration-200",
-    overHero ? "text-white/70 hover:text-white" : "text-foreground/55 hover:text-foreground",
+    "text-[15px] font-medium tracking-[0.01em] transition-colors duration-200",
+    overHero ? "text-white/80 hover:text-white" : "text-foreground/70 hover:text-foreground",
   ].join(" ");
 
   return (
@@ -50,8 +50,8 @@ const Header = ({ variant = "default" }: HeaderProps) => {
         isScrolled && !overHero ? "bg-white/85 backdrop-blur-md" : "bg-transparent",
       ].join(" ")}
     >
-      <div className="px-6 md:px-10 lg:px-14">
-        <div className="flex items-center justify-end gap-7 py-4">
+      <div className="max-w-[1080px] mx-auto px-5 md:px-6">
+        <div className="flex items-center justify-end gap-8 md:gap-10 py-5 md:py-6">
           <Link to="/about" className={link}>
             About
           </Link>
