@@ -131,15 +131,18 @@ const Home = () => {
                         I design products, then I build them.
                     </h1>
                     <p className="text-base md:text-lg text-foreground/70 leading-relaxed max-w-[62ch]">
-                        Product designer at Collage AI, based in Boston. Before Collage, I designed AI
-                        products at HP, Verizon and Integrate BPD. My engineering background means I{" "}
+                        Building a learning platform at Collage AI, based in Boston. Before Collage, I've
+                        supported early-stage startups through zero-to-one and shipped enterprise products
+                        with teams at HP and Verizon. Lately I've been closing the gap between design and
+                        development: a shared design system and a{" "}
                         <a
                             href="#builds"
                             className="text-foreground underline underline-offset-4 decoration-foreground/30 hover:decoration-foreground transition-colors"
                         >
-                            prototype in code and prompts
-                        </a>
-                        , not just Figma — so ideas get tested early and ship with less guesswork.
+                            prototyping loop
+                        </a>{" "}
+                        fast enough that ideas get tested in days, not debated for sprints. The newer tools
+                        help — the structure is what makes them useful.
                     </p>
                 </Shell>
 
