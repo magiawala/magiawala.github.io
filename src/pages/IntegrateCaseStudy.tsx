@@ -16,7 +16,7 @@ const IntegrateCaseStudy = () => {
     usePageAnalytics("Integrate Page");
 
     return (
-        <div className="min-h-screen bg-background font-inter">
+        <div className="min-h-screen bg-background font-lato">
             <Header variant="default" />
 
             <main>

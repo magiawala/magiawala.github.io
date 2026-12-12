@@ -14,8 +14,8 @@ export default {
     },
     extend: {
       fontFamily: {
-        outfit: ["Outfit", "sans-serif"],
-        inter: ["Inter", "sans-serif"],
+        sans: ["Lato", "sans-serif"],
+        lato: ["Lato", "sans-serif"],
       },
       colors: {
         border: "hsl(var(--border))",

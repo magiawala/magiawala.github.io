@@ -15,9 +15,8 @@ const About = () => {
     usePageAnalytics("About Page");
 
     return (
-        <div className="min-h-screen font-outfit relative">
+        <div className="min-h-screen font-lato relative">
             {/* Background Gradient matching Home */}
-            <div className="background-gradient" />
 
             <Header variant="home" />
 
@@ -55,7 +54,7 @@ const About = () => {
                             </h1>
                             <p className="text-lg text-zinc-600 leading-relaxed max-w-2xl">
                                 I'm a Developer turned Designer. At Collage AI I'm a product designer, owning the
-                                product end to end — and my engineering background means I spend as much time in code and prompts
+                                product end to end. My engineering background means I spend as much time in code and prompts
                                 as I do in Figma: building the design system, shipping UI changes myself, and prototyping with AI
                                 instead of describing what I'd build.
                             </p>

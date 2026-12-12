@@ -4,7 +4,12 @@ import { ArrowRight, ArrowUpRight } from "lucide-react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { usePageAnalytics } from "@/hooks/usePageAnalytics";
-import profileImage from "@/assets/profile-2949.jpg";
+import collageCover from "@/assets/collage-cover.jpg";
+import dMark from "@/assets/logos/logo-generated-d.png";
+import hpLogo from "@/assets/logos/hp-logo.png";
+import verizonLogo from "@/assets/logos/verizon-logo.png";
+import integrateLogo from "@/assets/logos/integrate-logo.png";
+import genuinLogo from "@/assets/logos/genuin-logo.png";
 import verizonThumb from "@/assets/verizon-thumb.png";
 import hpThumb from "@/assets/hp-thumb.png";
 import nuanceoThumb from "@/assets/nuanceo-card.jpg";
@@ -16,16 +21,6 @@ import musicThumb from "@/assets/music-thumb.png";
 import "@/assets/original-home.css";
 
 /* ---------- data ---------- */
-
-/* Logos are intentionally omitted: every brand PNG in src/assets/logos is a
-   low-alpha watermark variant that stays illegible at this size, and no CSS
-   filter can restore alpha. Swap in full-opacity marks to reinstate them. */
-const EXPERIENCE = [
-    { company: "Collage AI", role: "Product Designer", current: true },
-    { company: "Integrate BPD", role: "Product Designer" },
-    { company: "Verizon", role: "Product Designer" },
-    { company: "HP Inc.", role: "Product Researcher" },
-];
 
 const WORK = [
     {
@@ -77,14 +72,14 @@ const BUILDS = [
 ];
 
 const JOURNEY = [
-    { role: "Product Designer", org: "Collage AI, Inc.", years: "2026 — Present" },
-    { role: "Product Designer", org: "Integrate BPD", years: "2025 — 26" },
+    { role: "Product Designer", org: "Collage AI, Inc.", years: "2026 - Present" },
+    { role: "Product Designer", org: "Integrate BPD", years: "2025 - 26" },
     { role: "Product Designer", org: "Verizon", years: "2025" },
     { role: "Product Researcher", org: "HP Inc.", years: "2024" },
-    { role: "Design Engineer", org: "Comet Lab", years: "2023 — 24" },
-    { role: "Master of Science, HCI", org: "Indiana University", years: "2023 — 25" },
+    { role: "Design Engineer", org: "Comet Lab", years: "2023 - 24" },
+    { role: "Master of Science, HCI", org: "Indiana University", years: "2023 - 25" },
     { role: "UX Analyst", org: "Genuin Inc.", years: "2023" },
-    { role: "B.Tech, Computer Science", org: "Ahmedabad University", years: "2017 — 21" },
+    { role: "B.Tech, Computer Science", org: "Ahmedabad University", years: "2017 - 21" },
 ];
 
 /* ---------- shared bits ---------- */
@@ -115,19 +110,18 @@ const Home = () => {
     }, [location]);
 
     return (
-        <div className="min-h-screen font-outfit">
-            <div className="background-gradient" />
+        <div className="min-h-screen font-lato">
             <Header variant="home" />
 
             <main>
                 {/* ---------- Hero ---------- */}
-                <Shell className="pt-32 md:pt-40 pb-16">
+                <Shell className="pt-32 md:pt-40 pb-20 md:pb-28">
                     <img
-                        src={profileImage}
+                        src={dMark}
                         alt="Devanshu Magiawala"
-                        className="w-16 h-16 rounded-full object-cover grayscale mb-8"
+                        className="w-14 h-14 object-contain mb-8"
                     />
-                    <h1 className="text-[1.75rem] md:text-[2.5rem] font-bold text-foreground leading-[1.15] tracking-tight mb-6 max-w-[20ch]">
+                    <h1 className="text-[1.75rem] md:text-[2.5rem] font-bold text-foreground leading-[1.15] tracking-tight mb-6">
                         I design products, then I build them.
                     </h1>
                     <p className="text-base md:text-lg text-foreground/70 leading-relaxed max-w-[62ch]">
@@ -142,65 +136,41 @@ const Home = () => {
                             prototyping loop
                         </a>{" "}
                         fast enough that ideas get tested in days, not debated for sprints. The newer tools
-                        help — the structure is what makes them useful.
+                        help. The structure is what makes them useful.
                     </p>
-                </Shell>
 
-                {/* ---------- Experience strip ---------- */}
-                <Shell className="pb-20 md:pb-28">
-                    <div className="border-t border-border/60 pt-10">
-                        <SectionLabel>Experience</SectionLabel>
-                        <ul className="flex flex-col gap-4">
-                            {EXPERIENCE.map((item) => (
-                                <li key={item.company} className="flex items-center gap-4 text-sm md:text-base">
-                                    <span className="w-[150px] shrink-0 font-semibold text-foreground tracking-tight">
-                                        {item.company}
-                                    </span>
-                                    <span className="text-foreground/25">·</span>
-                                    <span className="text-foreground/60">{item.role}</span>
-                                    {item.current && (
-                                        <span className="ml-1 text-[10px] font-semibold tracking-wider uppercase text-[#731826] border border-[#731826]/30 rounded-full px-2 py-0.5">
-                                            Now
-                                        </span>
-                                    )}
-                                </li>
-                            ))}
-                        </ul>
+                    {/* Prior companies, deliberately understated */}
+                    <div className="flex flex-wrap gap-8 md:gap-12 items-center mt-10">
+                        <img src={hpLogo} alt="HP" className="h-9 md:h-12 w-auto opacity-50 grayscale hover:opacity-100 hover:grayscale-0 transition-all duration-300" />
+                        <img src={verizonLogo} alt="Verizon" className="h-6 md:h-8 w-auto opacity-50 grayscale hover:opacity-100 hover:grayscale-0 transition-all duration-300" />
+                        <img src={integrateLogo} alt="Integrate BPD" className="h-6 md:h-8 w-auto opacity-50 grayscale hover:opacity-100 hover:grayscale-0 transition-all duration-300" />
+                        <img src={genuinLogo} alt="Genuin" className="h-9 md:h-12 w-auto opacity-50 grayscale hover:opacity-100 hover:grayscale-0 transition-all duration-300" />
                     </div>
                 </Shell>
 
                 {/* ---------- Work ---------- */}
                 <Shell id="work" className="pb-16">
-                    <h2 className="text-2xl md:text-3xl font-bold text-foreground mb-12">Work</h2>
+                    <h2 className="text-2xl md:text-3xl font-bold text-foreground mb-12 border-t border-border/60 pt-12">Work</h2>
 
-                    {/* Current role — links out */}
+                    {/* Current role, links out */}
                     <a
                         href="https://www.collage-ai.com"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="group block mb-16 md:mb-20 no-underline"
                     >
-                        <div
-                            className="rounded-2xl overflow-hidden aspect-[16/10] mb-6 flex flex-col items-center justify-center text-center p-10"
-                            style={{ background: "linear-gradient(150deg, #11161F 0%, #232E3F 100%)" }}
-                        >
-                            <span className="font-mono text-[11px] tracking-[0.25em] uppercase text-white/40 mb-5">
-                                Teaching &amp; Learning Platform
-                            </span>
-                            <span className="text-white text-3xl md:text-4xl font-semibold tracking-tight mb-4">
-                                Collage AI
-                            </span>
-                            <span className="h-px w-12 bg-white/20 mb-5" />
-                            <span className="font-mono text-[11px] tracking-wider text-white/50 group-hover:text-white/80 transition-colors inline-flex items-center gap-1.5">
-                                collage-ai.com
-                                <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
-                            </span>
+                        <div className="rounded-2xl overflow-hidden aspect-[16/10] mb-6 bg-muted border border-border/70">
+                            <img
+                                src={collageCover}
+                                alt="Collage AI"
+                                className="w-full h-full object-cover"
+                            />
                         </div>
                         <h3 className="text-xl md:text-2xl font-bold text-foreground mb-2 leading-snug">
                             Designing an AI learning platform that lifts learning rate 15%
                         </h3>
                         <p className="text-foreground/70 leading-relaxed max-w-[70ch]">
-                            Own design across the full course lifecycle — delivery, tutoring and assessment —
+                            Own design across the full course lifecycle: delivery, tutoring and assessment,
                             including a personalized AI tutor. Built the token-based design system and led
                             brand and web design, lifting conversion 5%.
                         </p>
@@ -213,7 +183,7 @@ const Home = () => {
                     {WORK.map((item) => (
                         <Link key={item.href} to={item.href} className="group block mb-16 md:mb-20 no-underline">
                             <div
-                                className="rounded-2xl overflow-hidden aspect-[16/10] mb-6 bg-muted flex items-center justify-center"
+                                className="rounded-2xl overflow-hidden aspect-[16/10] mb-6 bg-muted flex items-center justify-center border border-border/70"
                                 style={item.contain ? { backgroundColor: item.contain } : undefined}
                             >
                                 <img

@@ -44,7 +44,7 @@ const ProjectPresentation = ({ title, pdfUrl, figmaUrl, backRoute, nextRoute, ne
   };
 
   return (
-    <div className="min-h-screen bg-zinc-50 dark:bg-zinc-950 font-inter">
+    <div className="min-h-screen bg-zinc-50 dark:bg-zinc-950 font-lato">
       {/* Utility Header */}
       <header className="fixed top-0 w-full bg-white/80 dark:bg-zinc-900/80 backdrop-blur-md border-b border-zinc-200 dark:border-zinc-800 z-50">
         <div className="container mx-auto px-6 h-16 flex items-center justify-between">
