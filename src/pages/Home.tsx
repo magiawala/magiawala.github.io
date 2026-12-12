@@ -86,12 +86,6 @@ const JOURNEY = [
 
 /* ---------- shared bits ---------- */
 
-const SectionLabel = ({ children }: { children: React.ReactNode }) => (
-    <h2 className="text-[11px] font-semibold tracking-[0.2em] uppercase text-foreground/40 mb-10">
-        {children}
-    </h2>
-);
-
 const Shell = ({ id, children, className = "" }: { id?: string; children: React.ReactNode; className?: string }) => (
     <section id={id} className={`max-w-[1080px] mx-auto px-6 ${className}`}>
         {children}
@@ -237,35 +231,6 @@ const Home = () => {
                                 </a>
                             ))}
                         </div>
-                    </div>
-                </Shell>
-
-                {/* ---------- About ---------- */}
-                <Shell id="about" className="pb-20 md:pb-28">
-                    <div className="border-t border-border/60 pt-12">
-                        <SectionLabel>About me</SectionLabel>
-                        <h2 className="text-xl md:text-2xl font-bold text-foreground mb-6 leading-snug max-w-[28ch]">
-                            I write code, shoot hoops, and argue about Harry Potter.
-                        </h2>
-                        <div className="space-y-5 text-foreground/70 leading-relaxed max-w-[65ch]">
-                            <p>
-                                I'm Devanshu (pronounced DE-vahn-shoo), a developer who moved into design. I'd
-                                rather build and test an idea than describe it, which is how I ended up doing
-                                both jobs.
-                            </p>
-                            <p>
-                                At work that means owning the design system, shipping UI changes myself, and
-                                leaning on tools like Claude and Cursor to get concepts in front of users
-                                faster. Away from the screen it's basketball, music, and the nearest beach.
-                            </p>
-                        </div>
-                        <Link
-                            to="/about"
-                            className="mt-6 inline-flex items-center gap-1.5 text-sm font-semibold text-foreground/80 hover:text-foreground transition-colors no-underline"
-                        >
-                            More about me
-                            <ArrowRight className="w-4 h-4" aria-hidden="true" />
-                        </Link>
                     </div>
                 </Shell>
 
