@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { Link, useLocation } from "react-router-dom";
 import Header from "@/components/Header";
 import HeroSection from "@/components/HeroSection";
@@ -57,6 +58,54 @@ const Home = () => {
 
                 {/* Featured Projects */}
                 <section id="work" className="featured-projects !pb-0">
+                    {/* Project 0: Collage AI — current role, links out */}
+                    <article className="project-showcase-item">
+                        <a
+                            href="https://www.collage-ai.com"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="project-thumb group flex flex-col items-center justify-center overflow-hidden rounded-2xl w-full aspect-[4/3] p-10 text-center no-underline"
+                            style={{ background: "linear-gradient(150deg, #11161F 0%, #232E3F 100%)" }}
+                        >
+                            <span className="font-mono text-[11px] tracking-[0.25em] uppercase text-white/40 mb-5">
+                                Teaching &amp; Learning Platform
+                            </span>
+                            <span className="text-white text-3xl md:text-4xl font-semibold tracking-tight mb-4">
+                                Collage AI
+                            </span>
+                            <span className="h-px w-12 bg-white/20 mb-5" />
+                            <span className="font-mono text-[11px] tracking-wider text-white/50 group-hover:text-white/80 transition-colors inline-flex items-center gap-1.5">
+                                collage-ai.com
+                                <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
+                            </span>
+                        </a>
+                        <div className="project-details">
+                            <span className="role-label">Collage AI · Product Designer</span>
+                            <h2 className="project-title-large">
+                                Designing and building an AI learning platform, end to end
+                            </h2>
+                            <div className="project-tags">
+                                <span className="tag-pill" style={{ backgroundColor: 'rgba(115, 24, 38, 0.10)', color: '#731826' }}>Design System</span>
+                                <span className="tag-pill" style={{ backgroundColor: 'rgba(115, 24, 38, 0.10)', color: '#731826' }}>Brand &amp; Web</span>
+                                <span className="tag-pill" style={{ backgroundColor: 'rgba(115, 24, 38, 0.10)', color: '#731826' }}>AI Prototyping</span>
+                            </div>
+                            <p className="project-desc-text">
+                                Own design across the full course lifecycle — delivery, tutoring and assessment —
+                                including a personalized AI tutor that lifted learning rate by 15%. Built the
+                                token-based design system, led brand and web design, and work in code and prompts
+                                alongside Figma to get ideas in front of users faster.
+                            </p>
+                            <a
+                                href="https://www.collage-ai.com"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="view-project-link"
+                            >
+                                Visit Collage AI <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
+                            </a>
+                        </div>
+                    </article>
+
                     {/* Project 1: Integrate */}
                     <article className="project-showcase-item">
                         <div className="project-thumb flex items-center justify-center overflow-hidden rounded-2xl w-full aspect-[4/3]" style={{ backgroundColor: '#001C3E' }}>
@@ -75,7 +124,7 @@ const Home = () => {
                                 Designed the core user experience for a BPD & C-PTSD self-therapy startup, reducing user churn by 30% through guided video-first content and intuitive onboarding.
                             </p>
                             <Link to="/integrate" className="view-project-link">
-                                View Project →
+                                View Project <ArrowRight className="w-4 h-4" aria-hidden="true" />
                             </Link>
                         </div>
                     </article>
@@ -99,7 +148,7 @@ const Home = () => {
                                 product concepts and helping SMB teams close deals faster.
                             </p>
                             <Link to="/verizon" className="view-project-link">
-                                View Project →
+                                View Project <ArrowRight className="w-4 h-4" aria-hidden="true" />
                             </Link>
                         </div>
                     </article>
@@ -125,7 +174,7 @@ const Home = () => {
                                 task completion by 25%.
                             </p>
                             <Link to="/hp" className="view-project-link">
-                                View Project →
+                                View Project <ArrowRight className="w-4 h-4" aria-hidden="true" />
                             </Link>
                         </div>
                     </article>
@@ -148,7 +197,7 @@ const Home = () => {
                                 Led user testing and redesign of an art critique platform, resulting in a 30% faster task completion and 4x increase in daily active users.
                             </p>
                             <Link to="/nuanceo" className="view-project-link">
-                                View Project →
+                                View Project <ArrowRight className="w-4 h-4" aria-hidden="true" />
                             </Link>
                         </div>
                     </article>
@@ -171,7 +220,7 @@ const Home = () => {
                             <p className="text-foreground/70 text-sm leading-relaxed mb-4">
                                 Real-world anomaly detection in surveillance videos using deep learning techniques to identify irregular patterns in crowded scenes.
                             </p>
-                            <span className="text-sm font-semibold text-blue-600 group-hover:translate-x-1 transition-transform inline-block">View on GitHub →</span>
+                            <span className="text-sm font-semibold text-blue-600 group-hover:translate-x-1 transition-transform inline-flex items-center gap-1">View on GitHub <ArrowUpRight className="w-4 h-4" aria-hidden="true" /></span>
                         </a>
 
                         {/* Project 2: Satellite Image Processing */}
@@ -183,7 +232,7 @@ const Home = () => {
                             <p className="text-foreground/70 text-sm leading-relaxed mb-4">
                                 Advanced image processing pipeline for analyzing and segmenting satellite imagery for environmental and urban monitoring.
                             </p>
-                            <span className="text-sm font-semibold text-emerald-600 group-hover:translate-x-1 transition-transform inline-block">View on GitHub →</span>
+                            <span className="text-sm font-semibold text-emerald-600 group-hover:translate-x-1 transition-transform inline-flex items-center gap-1">View on GitHub <ArrowUpRight className="w-4 h-4" aria-hidden="true" /></span>
                         </a>
 
                         {/* Project 3: Music Instrument Classifier */}
@@ -195,7 +244,7 @@ const Home = () => {
                             <p className="text-foreground/70 text-sm leading-relaxed mb-4">
                                 Audio analysis model capable of classifying different musical instruments from raw audio clips using spectral feature extraction.
                             </p>
-                            <span className="text-sm font-semibold text-purple-600 group-hover:translate-x-1 transition-transform inline-block">View on GitHub →</span>
+                            <span className="text-sm font-semibold text-purple-600 group-hover:translate-x-1 transition-transform inline-flex items-center gap-1">View on GitHub <ArrowUpRight className="w-4 h-4" aria-hidden="true" /></span>
                         </a>
                     </div>
                 </section>

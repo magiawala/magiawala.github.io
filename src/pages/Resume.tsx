@@ -32,7 +32,7 @@ const Resume = () => {
           <section className="mb-16 text-left">
             <h2 className="section-label mb-8 text-left">SUMMARY</h2>
             <p className="body-text max-w-4xl text-left">
-              Product Designer with more than 3 years of expertise delivering seamless digital experiences by translating complex technical requirements into intuitive human-centered interfaces, seeking to drive measurable impact
+              Product Designer with more than 4 years of expertise delivering seamless digital experiences by translating complex technical requirements into intuitive human-centered interfaces, seeking to drive measurable impact for the design team
             </p>
           </section>
 
@@ -41,6 +41,26 @@ const Resume = () => {
             <h2 className="section-label mb-8 text-left">EXPERIENCE</h2>
 
             <div className="space-y-12">
+              {/* Collage AI */}
+              <div className="border-b border-border pb-8">
+                <div className="flex flex-col md:flex-row md:justify-between md:items-start mb-4">
+                  <div>
+                    <h3 className="text-xl font-semibold text-foreground">
+                      Product Designer, Education Tech
+                    </h3>
+                    <p className="text-foreground">Collage AI, Inc. - Boston, Massachusetts</p>
+                  </div>
+                  <p className="text-muted-foreground mt-2 md:mt-0">
+                    Jun 2026 - Present
+                  </p>
+                </div>
+                <ul className="list-disc list-outside ml-5 space-y-2 text-base leading-[1.8] text-secondary-foreground">
+                  <li>Owned end-to-end design of an AI-powered education platform, covering the design, delivery, and assessment cycle for an academic classroom environment, including a personalized AI tutor that increased learning rate by 15%</li>
+                  <li>Built a token-based design system to standardize the platform's design language and supported the adoption of Claude as a primary tool for prototyping and concept generation, improving product iteration speed and decision-making</li>
+                  <li>Led branding and web design efforts, shaping the platform's visual identity and brand messaging to ensure consistency across the product, contributing to a 5% increase in conversion rate</li>
+                </ul>
+              </div>
+
               {/* Integrate BPD */}
               <div className="border-b border-border pb-8">
                 <div className="flex flex-col md:flex-row md:justify-between md:items-start mb-4">
@@ -48,10 +68,10 @@ const Resume = () => {
                     <h3 className="text-xl font-semibold text-foreground">
                       Product Designer, Health Tech
                     </h3>
-                    <p className="text-foreground">Integrate BPD - Pleasanton, California</p>
+                    <p className="text-foreground">Integrate BPD (acquired by My Healing Work) - Pleasanton, California</p>
                   </div>
                   <p className="text-muted-foreground mt-2 md:mt-0">
-                    Jul 2025 - Present
+                    Jul 2025 - May 2026
                   </p>
                 </div>
                 <ul className="list-disc list-outside ml-5 space-y-2 text-base leading-[1.8] text-secondary-foreground">
@@ -187,11 +207,11 @@ const Resume = () => {
             <div className="space-y-4">
               <div>
                 <h3 className="text-lg font-semibold text-foreground mb-2">Design Tools</h3>
-                <p className="text-secondary-foreground">Figma, Adobe Creative Suite, Sketch, Protopie, Maze, Google Analytics, Survey Monkey</p>
+                <p className="text-secondary-foreground">Figma, Adobe Creative Suite, Sketch, Protopie, Maze, Google Analytics, Claude, v0, Lovable</p>
               </div>
               <div>
                 <h3 className="text-lg font-semibold text-foreground mb-2">Technical Skills</h3>
-                <p className="text-secondary-foreground">Tailwind, Javascript, Node, React, Python, PyTorch, Matlab, MongoDB, GitHub</p>
+                <p className="text-secondary-foreground">HTML/CSS (React, Tailwind), Javascript, Node, Python, PyTorch, GitHub, Data Visualization, Cursor, Claude</p>
               </div>
             </div>
           </section>

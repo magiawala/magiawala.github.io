@@ -1,3 +1,4 @@
+import { ArrowUpRight } from "lucide-react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { usePageAnalytics } from "@/hooks/usePageAnalytics";
@@ -37,8 +38,8 @@ const About = () => {
                             <h3 className="text-sm font-bold tracking-widest text-[#731826] uppercase">Connect</h3>
                             <a href="mailto:devanshumag@gmail.com" className="text-zinc-600 hover:text-black transition-colors font-medium">devanshumag@gmail.com</a>
                             <div className="flex gap-6 mt-2">
-                                <a href="https://linkedin.com/in/magiawala" target="_blank" rel="noopener noreferrer" className="text-zinc-500 hover:text-[#0A66C2] transition-colors">LinkedIn ↗</a>
-                                <a href="https://github.com/magiawala" target="_blank" rel="noopener noreferrer" className="text-zinc-500 hover:text-black transition-colors">GitHub ↗</a>
+                                <a href="https://linkedin.com/in/magiawala" target="_blank" rel="noopener noreferrer" className="text-zinc-500 hover:text-[#0A66C2] transition-colors inline-flex items-center gap-1">LinkedIn <ArrowUpRight className="w-4 h-4" aria-hidden="true" /></a>
+                                <a href="https://github.com/magiawala" target="_blank" rel="noopener noreferrer" className="text-zinc-500 hover:text-black transition-colors inline-flex items-center gap-1">GitHub <ArrowUpRight className="w-4 h-4" aria-hidden="true" /></a>
                             </div>
                         </div>
                     </div>
@@ -53,8 +54,10 @@ const About = () => {
                                 DE-vahn-shoo
                             </h1>
                             <p className="text-lg text-zinc-600 leading-relaxed max-w-2xl">
-                                I'm a Developer turned Designer, passionate about crafting data-driven solutions that solve real problems.
-                                My background in engineering allows me to bridge the gap between design and development seamlessly.
+                                I'm a Developer turned Designer. At Collage AI I'm a product designer, owning the
+                                product end to end — and my engineering background means I spend as much time in code and prompts
+                                as I do in Figma: building the design system, shipping UI changes myself, and prototyping with AI
+                                instead of describing what I'd build.
                             </p>
                         </div>
 
@@ -73,6 +76,14 @@ const About = () => {
                                 />
                             </div>
                             <div className="space-y-4">
+                                <div className="border-l-2 border-[#731826] pl-6 py-1">
+                                    <h4 className="font-bold text-zinc-900">Collage AI, Inc.</h4>
+                                    <p className="text-zinc-500">Product Designer (Education Tech)</p>
+                                </div>
+                                <div className="border-l-2 border-zinc-200 pl-6 py-1">
+                                    <h4 className="font-bold text-zinc-900">Integrate BPD</h4>
+                                    <p className="text-zinc-500">Product Designer (Health Tech)</p>
+                                </div>
                                 <div className="border-l-2 border-zinc-200 pl-6 py-1">
                                     <h4 className="font-bold text-zinc-900">HP Inc.</h4>
                                     <p className="text-zinc-500">Product Designer (AI & User Research)</p>
