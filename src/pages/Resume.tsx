@@ -12,7 +12,7 @@ const Resume = () => {
       <Header variant="standard" />
 
       <main className="pt-24 pb-20">
-        <div className="container mx-auto px-6 md:px-12 lg:px-16">
+        <div className="max-w-[1080px] mx-auto px-6">
           <div className="relative mb-12 pl-6">
             <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-foreground text-left">
               Resume

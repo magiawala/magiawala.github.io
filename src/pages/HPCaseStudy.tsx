@@ -46,7 +46,7 @@ const HPCaseStudy = () => {
 
                 {/* Project Overview / Intro Section */}
                 <section className="py-16 md:py-24">
-                    <div className="container mx-auto px-6 md:px-12 lg:px-16">
+                    <div className="max-w-[1080px] mx-auto px-6">
                         <div className="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-16">
                             {/* Left Column: Title & Role */}
                             <div className="md:col-span-4">
@@ -72,7 +72,7 @@ const HPCaseStudy = () => {
 
                 {/* Banner Image */}
                 <div className="w-full mb-16 md:mb-24 mt-8">
-                    <div className="container mx-auto px-6 md:px-12 lg:px-16">
+                    <div className="max-w-[1080px] mx-auto px-6">
                         <div className="rounded-lg overflow-hidden shadow-sm">
                             <img src={HPBanner} alt="Verizon Business Workflow" className="w-full h-auto" />
                         </div>
@@ -250,7 +250,7 @@ const HPCaseStudy = () => {
             </main>
 
             {/* Project Navigation */}
-            <div className="container mx-auto px-6 md:px-12 lg:px-16 py-12 md:py-24">
+            <div className="max-w-[1080px] mx-auto px-6 py-12 md:py-24">
                 <div className="flex justify-between items-center">
                     {/* Previous Project */}
                     <Link to="/verizon" className="group text-left p-4 -ml-4 rounded-lg hover:bg-gray-50 transition-colors">

@@ -48,7 +48,7 @@ const VerizonCaseStudy = () => {
 
         {/* Project Overview / Intro Section */}
         <section className="py-16 md:py-24">
-          <div className="container mx-auto px-6 md:px-12 lg:px-16">
+          <div className="max-w-[1080px] mx-auto px-6">
             <div className="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-16">
               {/* Left Column: Title & Role */}
               <div className="md:col-span-4">
@@ -72,7 +72,7 @@ const VerizonCaseStudy = () => {
 
         {/* Banner Image */}
         <div className="w-full mb-16 md:mb-24 mt-8">
-          <div className="container mx-auto px-6 md:px-12 lg:px-16">
+          <div className="max-w-[1080px] mx-auto px-6">
             <div className="rounded-lg overflow-hidden shadow-sm">
               <img src={verizonBanner} alt="Verizon Business Workflow" className="w-full h-auto" />
             </div>
@@ -220,7 +220,7 @@ const VerizonCaseStudy = () => {
 
         {/* Full Design Video Section */}
         {/* <div className="w-full bg-gray-50 py-16 md:py-24 mb-16">
-          <div className="container mx-auto px-6 md:px-12 lg:px-16">
+          <div className="max-w-[1080px] mx-auto px-6">
             <div className="bg-gray-200 rounded-lg shadow-sm flex items-center justify-center text-gray-400 border border-dashed border-gray-300 overflow-hidden">
               <LazyVideo src={fullPrototypeVideo} autoPlay loop muted playsInline className="w-full h-auto" />
             </div>
@@ -251,7 +251,7 @@ const VerizonCaseStudy = () => {
         </CaseStudySection>
         {/* Photo Gallery (Overview Images) */}
         <div className="w-full bg-gray-50 py-16 md:py-24 mb-16">
-          <div className="container mx-auto px-6 md:px-12 lg:px-16">
+          <div className="max-w-[1080px] mx-auto px-6">
             <div className="grid grid-cols-2 md:grid-cols-3 gap-3 md:gap-6">
               <div className="aspect-[4/5] overflow-hidden rounded-md shadow-sm">
                 <img
@@ -284,7 +284,7 @@ const VerizonCaseStudy = () => {
       </main>
 
       {/* Project Navigation */}
-      <div className="container mx-auto px-6 md:px-12 lg:px-16 py-12 md:py-24">
+      <div className="max-w-[1080px] mx-auto px-6 py-12 md:py-24">
         <div className="flex justify-between items-center">
           {/* Previous Project */}
           <Link to="/integrate" className="group text-left p-4 -ml-4 rounded-lg hover:bg-gray-50 transition-colors">

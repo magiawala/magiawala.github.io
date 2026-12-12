@@ -50,7 +50,7 @@ const Header = ({ variant = "default" }: HeaderProps) => {
         isScrolled && !overHero ? "bg-white/85 backdrop-blur-md" : "bg-transparent",
       ].join(" ")}
     >
-      <div className="max-w-[1080px] mx-auto px-5 md:px-6">
+      <div className="max-w-[1080px] mx-auto px-6">
         <div className="flex items-center justify-end gap-8 md:gap-10 py-5 md:py-6">
           <Link to="/about" className={link}>
             About

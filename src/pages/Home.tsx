@@ -3,6 +3,7 @@ import { Link, useLocation } from "react-router-dom";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import BuildLoop from "@/components/BuildLoop";
 import { usePageAnalytics } from "@/hooks/usePageAnalytics";
 import collageCover from "@/assets/collage-cover.jpg";
 import dMark from "@/assets/logos/logo-generated-d.png";
@@ -92,7 +93,7 @@ const SectionLabel = ({ children }: { children: React.ReactNode }) => (
 );
 
 const Shell = ({ id, children, className = "" }: { id?: string; children: React.ReactNode; className?: string }) => (
-    <section id={id} className={`max-w-[1080px] mx-auto px-5 md:px-6 ${className}`}>
+    <section id={id} className={`max-w-[1080px] mx-auto px-6 ${className}`}>
         {children}
     </section>
 );
@@ -125,20 +126,14 @@ const Home = () => {
                     <h1 className="text-[1.75rem] md:text-[2.5rem] font-bold text-foreground leading-[1.15] tracking-tight mb-6">
                         I'm Devanshu, a designer who builds.
                     </h1>
-                    <p className="text-base md:text-lg text-foreground/70 leading-relaxed max-w-[62ch]">
-                        Building a learning platform at Collage AI, based in Boston. Before Collage, I've
-                        supported early-stage startups through zero-to-one and shipped enterprise products
-                        with teams at HP and Verizon. Lately I've been closing the gap between design and
-                        development: a shared design system and a{" "}
-                        <a
-                            href="#builds"
-                            className="text-foreground underline underline-offset-4 decoration-foreground/30 hover:decoration-foreground transition-colors"
-                        >
-                            prototyping loop
-                        </a>{" "}
-                        fast enough that ideas get tested in days, not debated for sprints. The newer tools
-                        help. The structure is what makes them useful.
-                    </p>
+                    <div className="grid md:grid-cols-[minmax(0,1fr)_auto] gap-8 md:gap-12 items-center">
+                        <p className="text-base md:text-lg text-foreground/70 leading-relaxed">
+                            Building a learning platform at Collage AI, based in Boston. Before
+                            Collage, I've supported early-stage startups through zero-to-one and
+                            shipped enterprise products with teams at HP and Verizon.
+                        </p>
+                        <BuildLoop className="w-[250px] md:w-[320px] shrink-0 text-foreground justify-self-start md:justify-self-end" />
+                    </div>
 
                     {/* Companies. Marks are pre-flattened to one neutral grey. */}
                     <div className="flex flex-wrap gap-8 md:gap-12 items-center mt-10">

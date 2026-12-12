@@ -36,7 +36,7 @@ const IntegrateCaseStudy = () => {
 
                 {/* Project Overview / Intro Section */}
                 <section className="py-16 md:py-24">
-                    <div className="container mx-auto px-6 md:px-12 lg:px-16">
+                    <div className="max-w-[1080px] mx-auto px-6">
                         <div className="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-16">
                             {/* Left Column: Title & Role */}
                             <div className="md:col-span-4">
@@ -329,7 +329,7 @@ const IntegrateCaseStudy = () => {
             </main>
 
             {/* Project Navigation */}
-            <div className="container mx-auto px-6 md:px-12 lg:px-16 py-12 md:py-24">
+            <div className="max-w-[1080px] mx-auto px-6 py-12 md:py-24">
                 <div className="flex justify-between items-center">
                     {/* Previous Project */}
                     <Link to="/nuanceo" className="group text-left p-4 -ml-4 rounded-lg hover:bg-gray-50 transition-colors">

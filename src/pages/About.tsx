@@ -20,7 +20,7 @@ const About = () => {
 
             <Header variant="home" />
 
-            <main className="pt-32 pb-20 px-6 md:px-12 lg:px-16 max-w-[1200px] mx-auto relative z-10">
+            <main className="pt-32 pb-20 max-w-[1080px] mx-auto px-6 relative z-10">
                 <div className="grid grid-cols-1 md:grid-cols-12 gap-12 md:gap-20">
 
                     {/* Left Column: Photo & Contact */}
