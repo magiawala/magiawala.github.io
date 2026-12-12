@@ -3,7 +3,7 @@ import { Link, useLocation } from "react-router-dom";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import ToolCycle from "@/components/ToolCycle";
+import ToolWeek from "@/components/ToolWeek";
 import { usePageAnalytics } from "@/hooks/usePageAnalytics";
 import collageCover from "@/assets/collage-cover.jpg";
 import dMark from "@/assets/logos/logo-generated-d.png";
@@ -132,7 +132,7 @@ const Home = () => {
                         shipped enterprise products with teams at HP and Verizon.
                     </p>
 
-                    <ToolCycle className="text-base md:text-lg text-foreground/70 leading-relaxed mt-5" />
+                    <ToolWeek className="text-base md:text-lg mt-6" />
 
                     {/* Companies. Marks are pre-flattened to one neutral grey. */}
                     <div className="flex flex-wrap gap-8 md:gap-12 items-center mt-10">
