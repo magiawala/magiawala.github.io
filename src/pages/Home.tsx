@@ -4,6 +4,7 @@ import { ArrowRight, ArrowUpRight } from "lucide-react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import AboutBoard from "@/components/AboutBoard";
+import JourneyArc from "@/components/JourneyArc";
 import { usePageAnalytics } from "@/hooks/usePageAnalytics";
 import collageCover from "@/assets/collage-cover.jpg";
 import dMark from "@/assets/logos/logo-generated-d.png";
@@ -74,14 +75,14 @@ const BUILDS = [
 ];
 
 const JOURNEY = [
-    { role: "Product Designer", org: "Collage AI, Inc.", years: "2026 - Present" },
-    { role: "Product Designer", org: "Integrate BPD", years: "2025 - 26" },
-    { role: "Product Designer", org: "Verizon", years: "2025" },
-    { role: "Product Researcher", org: "HP Inc.", years: "2024" },
-    { role: "Design Engineer", org: "Comet Lab", years: "2023 - 24" },
-    { role: "Master of Science, HCI", org: "Indiana University", years: "2023 - 25" },
-    { role: "UX Analyst", org: "Genuin Inc.", years: "2023" },
-    { role: "B.Tech, Computer Science", org: "Ahmedabad University", years: "2017 - 21" },
+    { role: "Product Designer", org: "Collage AI, Inc.", short: "Collage", years: "2026 - Present" },
+    { role: "Product Designer", org: "Integrate BPD", short: "Integrate", years: "2025 - 26" },
+    { role: "Product Designer", org: "Verizon", short: "Verizon", years: "2025" },
+    { role: "Product Researcher", org: "HP Inc.", short: "HP", years: "2024" },
+    { role: "Design Engineer", org: "Comet Lab", short: "Comet Lab", years: "2023 - 24" },
+    { role: "Master of Science, HCI", org: "Indiana University", short: "Indiana", years: "2023 - 25" },
+    { role: "UX Analyst", org: "Genuin Inc.", short: "Genuin", years: "2023" },
+    { role: "B.Tech, Computer Science", org: "Ahmedabad University", short: "Ahmedabad", years: "2017 - 21" },
 ];
 
 /* ---------- shared bits ---------- */
@@ -270,6 +271,15 @@ const Home = () => {
                 <Shell className="pb-24 md:pb-32">
                     <div className="border-t border-border/60 pt-12">
                         <h2 className="text-2xl md:text-3xl font-bold text-foreground mb-10">Journey</h2>
+
+                        {/* The arc is decorative and duplicates the list, so it is hidden
+                            from assistive tech and from narrow screens, where eight stops
+                            across one curve would be unreadable. */}
+                        <JourneyArc
+                            stops={[...JOURNEY].reverse()}
+                            className="hidden md:block text-foreground mb-14"
+                        />
+
                         <ul>
                             {JOURNEY.map((item) => (
                                 <li
