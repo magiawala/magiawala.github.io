@@ -41,7 +41,14 @@ const CaseStudyHero = ({
 
   return (
     <section
-      className="w-full min-h-screen flex items-end pt-16"
+      /* The site's old stylesheet still caps every bare <section> at 1100px
+         and pads it, which squeezed this hero's text into a narrow centred
+         band while its background and its mockup — both absolutely placed
+         against the window — kept running to the screen's edges. Above
+         1100px that cap is the only thing holding the text in, so it comes
+         off there and nowhere else: narrower screens render exactly as
+         they did. */
+      className="w-full min-h-screen flex items-end pt-16 min-[1100px]:max-w-none min-[1100px]:px-0"
       style={backgroundColor ? { backgroundColor } : undefined}
     >
       {/* Background Image with Gradient Overlay */}
