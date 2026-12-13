@@ -4,6 +4,7 @@ import { ArrowRight, ArrowUpRight } from "lucide-react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import AboutBoard from "@/components/AboutBoard";
+import HeroVenn from "@/components/HeroVenn";
 import JourneyArc from "@/components/JourneyArc";
 import { usePageAnalytics } from "@/hooks/usePageAnalytics";
 import collageCover from "@/assets/collage-cover.jpg";
@@ -111,16 +112,20 @@ const Home = () => {
             <Header variant="home" />
 
             <main>
-                {/* ---------- Hero ---------- */}
-                <Shell className="pt-32 md:pt-40 pb-20 md:pb-28">
+                {/* ---------- Hero ----------
+                    The statement is the h1 now, so the name has to do its work
+                    in the line directly under the board. */}
+                <HeroVenn />
+
+                <Shell className="pt-12 md:pt-16 pb-20 md:pb-28">
                     <img
                         src={dMark}
                         alt="Devanshu Magiawala"
                         className="w-14 h-14 object-contain mb-8"
                     />
-                    <h1 className="text-[1.75rem] md:text-[2.5rem] font-bold text-foreground leading-[1.15] tracking-tight mb-6">
+                    <p className="text-[1.75rem] md:text-[2.5rem] font-bold text-foreground leading-[1.15] tracking-tight mb-6">
                         I'm Devanshu, a designer who builds.
-                    </h1>
+                    </p>
                     <p className="text-base md:text-lg text-foreground/70 leading-relaxed max-w-[62ch]">
                         Building a learning platform at Collage AI, based in Boston. Before
                         Collage, I've supported early-stage startups through zero-to-one and
