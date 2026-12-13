@@ -16,6 +16,9 @@ export default {
       fontFamily: {
         sans: ["Lato", "sans-serif"],
         lato: ["Lato", "sans-serif"],
+        // Already loaded in index.html and used by the case studies' code
+        // blocks, so the file tree costs no extra font.
+        mono: ["Fira Code", "ui-monospace", "monospace"],
       },
       colors: {
         border: "hsl(var(--border))",

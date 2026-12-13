@@ -6,6 +6,7 @@ import Footer from "@/components/Footer";
 import AboutBoard from "@/components/AboutBoard";
 import JourneyArc from "@/components/JourneyArc";
 import ToolCycle from "@/components/ToolCycle";
+import FileTree from "@/components/FileTree";
 import { usePageAnalytics } from "@/hooks/usePageAnalytics";
 import collageCover from "@/assets/collage-cover.jpg";
 import dMark from "@/assets/logos/logo-generated-d.png";
@@ -110,6 +111,17 @@ const Home = () => {
     return (
         <div className="min-h-screen font-lato">
             <Header variant="home" />
+
+            {/* From xl up the page reads as a project: the tree on the left,
+                the work on the right. Below xl there is no room for a second
+                column, so the layout collapses and the header nav carries the
+                navigation on its own, as it always did. */}
+            <div className="xl:grid xl:grid-cols-[248px_minmax(0,1fr)] xl:gap-10 xl:max-w-[1400px] xl:mx-auto">
+                <aside className="hidden xl:block pl-6">
+                    <div className="sticky top-28">
+                        <FileTree />
+                    </div>
+                </aside>
 
             <main>
                 {/* ---------- Hero ----------
@@ -309,6 +321,7 @@ const Home = () => {
                     </div>
                 </Shell>
             </main>
+            </div>
 
             <Footer />
         </div>
