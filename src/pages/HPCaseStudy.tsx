@@ -13,8 +13,6 @@ import verizonGallery3 from "@/assets/verizon-gallery-3.png";
 
 import onboardingVideo from "@/assets/HPOnboarding.webm";
 import businessVideo from "@/assets/HPNav.webm";
-import recommendationsVideo from "@/assets/Recommendations.webm";
-import fullPrototypeVideo from "@/assets/Full Prototype.webm";
 
 
 import hpHero from "@/assets/hp-hero-2.png";

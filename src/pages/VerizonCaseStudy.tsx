@@ -14,7 +14,6 @@ import verizonGallery1 from "@/assets/verizon-gallery-1.jpg";
 import verizonGallery2 from "@/assets/verizon-gallery-2.jpg";
 import verizonGallery3 from "@/assets/verizon-gallery-3.png";
 
-import onboardingVideo from "@/assets/Onboarding.webm";
 import businessVideo from "@/assets/Understanding Business.webm";
 import recommendationsVideo from "@/assets/Recommendations.webm";
 import fullPrototypeVideo from "@/assets/Full Prototype.webm";
