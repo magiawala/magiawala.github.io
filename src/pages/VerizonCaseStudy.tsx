@@ -218,14 +218,14 @@ const VerizonCaseStudy = () => {
 
 
         {/* Full Design Video Section */}
-        {/* <div className="w-full bg-gray-50 py-16 md:py-24 mb-16">
+        <div className="w-full bg-gray-50 py-16 md:py-24 mb-16">
           <div className="max-w-[1080px] mx-auto px-6">
             <div className="bg-gray-200 rounded-lg shadow-sm flex items-center justify-center text-gray-400 border border-dashed border-gray-300 overflow-hidden">
               <LazyVideo src={fullPrototypeVideo} autoPlay loop muted playsInline className="w-full h-auto" />
             </div>
             <p className="text-center text-muted-foreground mt-6 text-sm md:text-base font-medium">Final Sales Assist Tool Design</p>
           </div>
-        </div> */}
+        </div>
 
 
 
