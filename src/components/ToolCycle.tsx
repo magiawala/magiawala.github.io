@@ -31,8 +31,8 @@ const NODES: Record<Key, {
     github: {
         x: 260, y: 116, name: "GitHub", mw: 28, mh: 28,
         stickers: [
-            { text: "proof", colour: "#181717", x: 178, y: 60, rot: -5 },
-            { text: "ship", colour: "#4a4a4a", x: 340, y: 54, rot: 5 },
+            { text: "ship", colour: "#181717", x: 344, y: 54, rot: 5 },
+            { text: "iterate", colour: "#4a4a4a", x: 176, y: 60, rot: -5 },
         ],
     },
     figma: {
