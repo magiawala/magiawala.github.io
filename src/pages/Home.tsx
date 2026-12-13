@@ -5,6 +5,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import AboutBoard from "@/components/AboutBoard";
 import JourneyArc from "@/components/JourneyArc";
+import ToolCycle from "@/components/ToolCycle";
 import { usePageAnalytics } from "@/hooks/usePageAnalytics";
 import collageCover from "@/assets/collage-cover.jpg";
 import dMark from "@/assets/logos/logo-generated-d.png";
@@ -111,24 +112,35 @@ const Home = () => {
             <Header variant="home" />
 
             <main>
-                {/* ---------- Hero ---------- */}
-                <Shell className="pt-32 md:pt-40 pb-20 md:pb-28">
-                    <img
-                        src={dMark}
-                        alt="Devanshu Magiawala"
-                        className="w-14 h-14 object-contain mb-8"
-                    />
-                    <h1 className="text-[1.75rem] md:text-[2.5rem] font-bold text-foreground leading-[1.15] tracking-tight mb-6">
-                        I'm Devanshu, a designer who builds.
-                    </h1>
-                    <p className="text-base md:text-lg text-foreground/70 leading-relaxed max-w-[62ch]">
-                        Building a learning platform at Collage AI, based in Boston. Before
-                        Collage, I've supported early-stage startups through zero-to-one and
-                        shipped enterprise products with teams at HP and Verizon.
-                    </p>
+                {/* ---------- Hero ----------
+                    Two columns from lg up: who he is on the left, the loop the
+                    work runs on at the right. Below lg they stack, words first —
+                    the diagram explains him, it does not introduce him. */}
+                <Shell className="pt-28 md:pt-36 pb-20 md:pb-28">
+                    <div className="grid lg:grid-cols-[1fr_minmax(0,460px)] gap-12 lg:gap-14 items-center">
+                        <div>
+                            <img
+                                src={dMark}
+                                alt="Devanshu Magiawala"
+                                className="w-14 h-14 object-contain mb-8"
+                            />
+                            <h1 className="text-[1.75rem] md:text-[2.5rem] font-bold text-foreground leading-[1.15] tracking-tight mb-6">
+                                I'm Devanshu, a designer who builds.
+                            </h1>
+                            <p className="text-base md:text-lg text-foreground/70 leading-relaxed max-w-[62ch]">
+                                Building a learning platform at Collage AI, based in Boston. Before
+                                Collage, I've supported early-stage startups through zero-to-one and
+                                shipped enterprise products with teams at HP and Verizon.
+                            </p>
+                        </div>
 
-                    {/* Companies. Marks are pre-flattened to one neutral grey. */}
-                    <div className="flex flex-wrap gap-8 md:gap-12 items-center mt-10">
+                        <ToolCycle />
+                    </div>
+
+                    {/* Companies. Marks are pre-flattened to one neutral grey.
+                        They sit under both columns rather than inside the left
+                        one, so they still read as a single line at full width. */}
+                    <div className="flex flex-wrap gap-x-8 gap-y-6 md:gap-x-12 items-center mt-12 md:mt-16">
                         <img src={collageLogo} alt="Collage AI" className="h-[20px] md:h-[27px] w-auto opacity-60 hover:opacity-100 transition-opacity duration-300" />
                         <img src={hpLogo} alt="HP" className="h-[30px] md:h-[40px] w-auto opacity-60 hover:opacity-100 transition-opacity duration-300" />
                         <img src={verizonLogo} alt="Verizon" className="h-[19px] md:h-[26px] w-auto opacity-60 hover:opacity-100 transition-opacity duration-300" />
